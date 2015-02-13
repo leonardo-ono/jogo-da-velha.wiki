@@ -7,6 +7,7 @@
 
 * Finalmente entendi o algoritmo minimax, basicamente funciona da seguinte forma: a partir do estado atual do jogo, deve se criar uma árvore do jogo contendo todas as possíveis jogadas. É atribuído uma nota para cada jogada que indica o quão bom é aquele movimento para se ganhar o jogo (função heurística). Por exemplo, podemos atribuir a nota 1 se AI ganhar, 0 se empatar e -1 se perder. Desta forma, na vez do AI jogar, dentre as possíveis jogadas, deve-se pegar o ramo com a maior nota obviamente para ter mais chances de ganhar. Já, no nodo da vez do jogador, deve se pegar o ramo com a pior nota prevendo que ele fará a melhor jogada.
 
+* Obs.: "Deste modo para um problema que não se conhece qual e' o melhor caminho em busca de uma solução, define-se uma função heurística que acredita-se levara a esta solução"
 
 ## Código Fonte ##
 ```
