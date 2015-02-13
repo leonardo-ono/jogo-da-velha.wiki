@@ -1,6 +1,8 @@
 # Jogo da Velha #
 
-* Camada de modelo com implementação de AI para jogo da velha;
+* Camada de modelo com implementação de AI para jogo da velha utilizando o algoritmo minimax
+* Ótima referência: http://ai-depot.com/articles/minimax-explained/
+
 
 ## Código Fonte ##
 ```
