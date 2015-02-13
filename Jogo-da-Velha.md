@@ -3,6 +3,10 @@
 * Camada de modelo com implementação de AI para jogo da velha utilizando o algoritmo minimax
 * Ótima referência: http://ai-depot.com/articles/minimax-explained/
 
+## Anotações ##
+
+* Finalmente entendi o algoritmo minimax, basicamente funciona da seguinte forma: é atribuído uma nota para cada jogada que indica o quão bom é aquele movimento para se ganhar o jogo. Por exemplo, podemos atribuir a nota 1 se AI ganhar, 0 se empatar e -1 se perder. Desta forma, na vez do AI jogar, deve-se pegar a maior nota obviamente para ter mais chances de ganhar. Já, na vez do jogador, deve se pegar a pior nota já prevendo que ele fará a melhor jogada.
+
 
 ## Código Fonte ##
 ```
